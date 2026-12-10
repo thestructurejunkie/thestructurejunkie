@@ -14,6 +14,27 @@
 
 **You call me when your head is full of brilliant ideas and your life or business looks like a junk drawer.**
 
+<details>
+<summary><b>:octocat: Wait, what is this place?</b> (click me if GitHub is new to you)</summary>
+<br>
+
+**For the devs checking my receipts:** GitHub is a cloud host for Git, the version-control system that tracks every change to every file. Every project here is a repo with a full commit history, branches for experiments, pull requests for reviewing changes, issues for bugs, and Actions that test and deploy automatically. My plugins ship straight from here: I push to `main`, and everyone who installed them gets the update.
+
+**Translated for humans:** it's a big garage where builders leave their tools out with the door wide open. Everything I've made is on these shelves. No key, no account, no computer science degree. Walk in, poke around, borrow my stuff. I don't need it back.
+
+**Nerd-to-human dictionary:**
+
+- `repo` = one project. One shelf in the garage.
+- `git commit -m "fix"` = saving your work with a note. My notes are a lot more polite at 9am than at 2am.
+- `branch` = a parallel universe where I try the risky idea without wrecking the real one.
+- `fork` = your own copy. Break it all you like. Mine survives.
+- `pull request` = "I changed something. Can someone check it before it goes live?"
+- `README.md` = the page you're reading right now. Yes, this whole thing is one text file.
+- `"It works on my machine"` = the most dangerous sentence in tech.
+- **Claude and Codex** = my AI coworkers. They never steal my lunch from the office fridge, and not once have they asked if I've tried turning it off and on again.
+
+</details>
+
 ### Why it works when the apps, planners and coaches didn't
 
 **I don't hand you a system. I find where yours snags.**<br>
@@ -42,6 +63,8 @@ Then we build the road from here to where you want to be, so you can grow withou
 
 And when your words finally sound like the person behind them? That's not a copywriting trick. That's what a clear head sounds like.
 
+### Why me
+
 I work with people who'd still do the thing if the money vanished tomorrow. People who want to share their gift, love the doing more than the trophy, and still make it pay.
 
 Because here's what nobody puts on the sales page: the interesting part of building anything is the mess. The client who wants a refund. The rule you didn't know existed. The day the internet decides it hates you. The "no, you can't do that" that sends you the long way round. That's not the business going wrong. That's the business teaching you.
@@ -50,29 +73,9 @@ In *A Dance with Dragons*, George R.R. Martin writes: "A reader lives a thousand
 
 I'm obsessed with learning, and I read like it's oxygen. I build the same way. Every book, every client, every stranger with a story, every stay-at-home mom who cracked the problem you've been stuck on for a year: it all goes in, and it all comes out in what I make. You never stop learning by doing.
 
-And here's the part most systems get wrong. Seth Godin's Purple Cow makes a simple point: nobody pulls over to look at a brown cow. Your strange route here, the scars, the odd mix of skills nobody else has: that's the purple. Most systems sand it off so you fit the template. I keep it, and build the stru<details>
-<summary><b>:octocat: Wait, what is this place?</b> (click me if GitHub is new to you)</summary>
-<br>
+And here's the part most systems get wrong. Seth Godin's Purple Cow makes a simple point: nobody pulls over to look at a brown cow. Your strange route here, the scars, the odd mix of skills nobody else has: that's the purple. Most systems sand it off so you fit the template. I keep it, and build the structure around it.
 
-**For the devs checking my receipts:** GitHub is a cloud host for Git, the version-control system that tracks every change to every file. Every project here is a repo with a full commit history, branches for experiments, pull requests for reviewing changes, issues for bugs, and Actions that test and deploy automatically. My plugins ship straight from here: I push to `main`, and everyone who installed them gets the update.
-
-**Translated for humans:** it's a big garage where builders leave their tools out with the door wide open. Everything I've made is on these shelves. No key, no account, no computer science degree. Walk in, poke around, borrow my stuff. I don't need it back.
-
-**Nerd-to-human dictionary:**
-
-- `repo` = one project. One shelf in the garage.
-- `git commit -m "fix"` = saving your work with a note. My notes are a lot more polite at 9am than at 2am.
-- `branch` = a parallel universe where I try the risky idea without wrecking the real one.
-- `fork` = your own copy. Break it all you like. Mine survives.
-- `pull request` = "I changed something. Can someone check it before it goes live?"
-- `README.md` = the page you're reading right now. Yes, this whole thing is one text file.
-- `"It works on my machine"` = the most dangerous sentence in tech.
-- **Claude and Codex** = my AI coworkers. They never steal my lunch from the office fridge, and not once have they asked if I've tried turning it off and on again.
-
-</details>. Take it. Use it.
-- **Claude and Codex** = the AI coworkers I build with. They never steal my lunch from the office fridge. Install steps are on each project page, written for humans, not for the guy who lives in the server room.
-
-</details>
+You still need the ups and downs, and real people to work through them with, because that's where the good stuff comes from. My job is to contain the mess so nothing breaks: not your head, not your body, not your business.
 
 ### This is for you if
 
@@ -111,7 +114,7 @@ Most of my clients are in the US. All of my work is custom.
 
 ### Don't take my word for it
 
-Here's something I built. It's free. Use it.
+Here's one of my builds. It's exam season, so I'm giving it away. Use it.
 
 <a href="https://github.com/thestructurejunkie/engineering-study-coach">
 <picture>
@@ -125,6 +128,8 @@ My son is at university studying marine engineering. He's smart, and when someth
 So I built him a tutor that explains things the way his brain works, with pictures, at 11pm when he's actually curious. And here's the part I care about most: it doesn't do the thinking for him. I want competent engineers, not people who can prompt their way through an exam. None of my kids get to use AI to replace their own thinking. It's there to make them think better.
 
 Then I gave it away. Free, to anyone.
+
+And it's one build out of many. Apps, AI assistants, client systems: the rest lives on my website. **[Go and have a look at thestructurejunkie.com](https://thestructurejunkie.com)**
 
 ### Why would I give it away?
 
