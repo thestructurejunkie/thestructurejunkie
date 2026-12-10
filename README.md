@@ -128,14 +128,14 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 - 🌐 [thestructurejunkie.com](https://thestructurejunkie.com)
 - 📸 [Instagram: @thestructurejunkie](https://www.instagram.com/thestructurejunkie)
 
-### The Pen and Salt app
+### Proof first. Then trust. Then business.
 
 I show before I charge. That's the whole point of this page, and it's how I want to work. I want to be around people who are obsessed with solving problems, the ones who can't walk past a mess without wanting to fix it. That's what I do: when something's missing, I build it. For me, and for anyone who needs it, shaped around what they actually want.
-
-So when I couldn't find a place where people prove what they can do before they pitch, I built one.
 
 In the old craft guilds, nobody got to call themselves a master on their word alone. You made a piece and put it on the table: a chair, a lock, a pair of boots. If it held up, you were in. That's where the word *masterpiece* comes from. Proof first. Then trust. Then business.
 
 Somewhere along the way we flipped it. Now it's the pitch first: the "free" guide that's really a funnel, the quick call that's really a sale. You're asked to trust before you've seen a single thing they've made.
 
-**The Pen and Salt app flips it back.** You post your problem, anonymously if you want. Problem solvers and experts answer it in the open: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see the masterpiece before you ever meet the maker. If someone's work speaks to you, you reach out. If not, you walk away with something that helped. No upsell. No catch.
+So I built a platform that flips it back. It's called **Pen and Salt**. You post your problem, anonymously if you want. Problem solvers and experts answer it in the open: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see the masterpiece before you ever meet the maker. If someone's work speaks to you, you reach out. If not, you walk away with something that helped. No upsell. No catch.
+
+Remember when networking meant helping someone out? Before affiliate links, referral fees, commission splits and contractor agreements. Before you had to pay a membership to sit in a room and swap business cards. You met someone good, they helped you, and you never forgot them. That's the kind of collaboration Pen and Salt is built for.
