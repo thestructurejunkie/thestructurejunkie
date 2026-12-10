@@ -47,24 +47,28 @@ Because here's what nobody puts on the sales page: the interesting part of build
 
 In *A Dance with Dragons*, George R.R. Martin writes: "A reader lives a thousand lives before he dies." Every book drops you into someone else's head. You get their mistakes, their wins, the thing they only figured out at the end, without having to live it all yourself.
 
-I'm obsessed with learning. Books, people, the internet, my own screw-ups. And building works the same way. Every client, every stranger with a story, every stay-at-home mom who cracked the problem you've been stuck on for a year: it all goes in, and it all comes out in what I make. You never stop learning by doing.
+I'm obsessed with learning, and I read like it's oxygen. I build the same way. Every book, every client, every stranger with a story, every stay-at-home mom who cracked the problem you've been stuck on for a year: it all goes in, and it all comes out in what I make. You never stop learning by doing.
 
-So I'm not here to sand the life out of your business. You need the ups and downs. You need to work through the hard parts with real people, because that's where the good stuff comes from. My job is to contain the mess so nothing breaks: not your head, not your body, not your business.
-
-<details>
-<summary><b>Wait, what is this place?</b> (click me if GitHub is new to you)</summary>
+And here's the part most systems get wrong. Seth Godin's Purple Cow makes a simple point: nobody pulls over to look at a brown cow. Your strange route here, the scars, the odd mix of skills nobody else has: that's the purple. Most systems sand it off so you fit the template. I keep it, and build the stru<details>
+<summary><b>:octocat: Wait, what is this place?</b> (click me if GitHub is new to you)</summary>
 <br>
 
-**The server room version:** GitHub is a distributed version-control platform built on Git. Public repositories, full commit history, branches, forks, pull requests, issue tracking, open-source licensing. Have you tried turning it off and on again?
+**For the devs checking my receipts:** GitHub is a cloud host for Git, the version-control system that tracks every change to every file. Every project here is a repo with a full commit history, branches for experiments, pull requests for reviewing changes, issues for bugs, and Actions that test and deploy automatically. My plugins ship straight from here: I push to `main`, and everyone who installed them gets the update.
 
-**Translated for normal people and proud tech dinosaurs:** it's a big garage where people who build things leave their tools out with the door wide open. Everything I've made is on these shelves. No key, no account, no computer science degree. Walk in, poke around, borrow my stuff. I don't need it back.
+**Translated for humans:** it's a big garage where builders leave their tools out with the door wide open. Everything I've made is on these shelves. No key, no account, no computer science degree. Walk in, poke around, borrow my stuff. I don't need it back.
 
 **Nerd-to-human dictionary:**
 
-- **Repository** = one folder, one project. Each tile below is one.
-- **Fork** = making your own copy. Go wild. You can't break mine.
-- **Commit history** = every change I ever made, timestamped. Receipts that I actually built it at 2am.
-- **Open source** = free. Take it. Use it.
+- `repo` = one project. One shelf in the garage.
+- `git commit -m "fix"` = saving your work with a note. My notes are a lot more polite at 9am than at 2am.
+- `branch` = a parallel universe where I try the risky idea without wrecking the real one.
+- `fork` = your own copy. Break it all you like. Mine survives.
+- `pull request` = "I changed something. Can someone check it before it goes live?"
+- `README.md` = the page you're reading right now. Yes, this whole thing is one text file.
+- `"It works on my machine"` = the most dangerous sentence in tech.
+- **Claude and Codex** = my AI coworkers. They never steal my lunch from the office fridge, and not once have they asked if I've tried turning it off and on again.
+
+</details>. Take it. Use it.
 - **Claude and Codex** = the AI coworkers I build with. They never steal my lunch from the office fridge. Install steps are on each project page, written for humans, not for the guy who lives in the server room.
 
 </details>
