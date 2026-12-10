@@ -77,12 +77,6 @@ And here's the part most systems get wrong. Seth Godin's Purple Cow makes a simp
 
 You still need the ups and downs, and real people to work through them with, because that's where the good stuff comes from. My job is to contain the mess so nothing breaks: not your head, not your body, not your business.
 
-### This is for you if
-
-You have twelve ideas, three half-built tools and a Notion graveyard. Or your life admin is held together by memory and good luck: paperwork everywhere, family logistics in your head, a system that only works on the days you're not tired.
-
-You'd rather have one thing that fits than ten things that almost do. If you want a template, there are a million of them. If you want the thing that only works for you, keep reading.
-
 ### Where I'm coming from
 
 I've been a lawyer, an Apple tech, a brand strategist and a copywriter. Different jobs, same skill: walk into the mess nobody else wants to touch, find the one thread that's actually stuck, and pull it.
@@ -105,16 +99,9 @@ Most of my clients are in the US. All of my work is custom.
 **For your head**
 - The decision factory: what to keep, what to drop, what's next, and in what order
 
-### Three ways in
+### Just in time for exam season: a little freebie
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/offers-dark.png">
-  <img alt="01 Clarity: I find what's broken, what's missing and what to fix first. 02 Foundation: we get your idea out of your head and into a real plan, brand and system. 03 Custom build: I design and build the fix, app, AI assistant or automation." src="assets/offers-light.png" width="100%">
-</picture>
-
-### Don't take my word for it
-
-Here's one of my builds. It's exam season, so I'm giving it away. Use it.
+One of my builds, free because it is. Use it.
 
 <a href="https://github.com/thestructurejunkie/engineering-study-coach">
 <picture>
@@ -127,21 +114,15 @@ My son is at university studying marine engineering. He's smart, and when someth
 
 So I built him a tutor that explains things the way his brain works, with pictures, at 11pm when he's actually curious. And here's the part I care about most: it doesn't do the thinking for him. I want competent engineers, not people who can prompt their way through an exam. None of my kids get to use AI to replace their own thinking. It's there to make them think better.
 
-Then I gave it away. Free, to anyone.
+Then I gave it away.
 
 And it's one build out of many. Apps, AI assistants, client systems: the rest lives on my website. **[Go and have a look at thestructurejunkie.com](https://thestructurejunkie.com)**
 
-### Why would I give it away?
+### Need more help? Send me the mess.
 
-Because the app was never the clever part. Anyone can build an app now. AI writes the code in an afternoon.
+Found me here and want to know more? Skip the brief. Skip the pitch deck. It doesn't even need to be professional.
 
-The clever part is everything before the code: sitting with one person's mess until you can see exactly where it snags. Nobody can download that part. That's what you're actually hiring.
-
-### Send me the mess
-
-Not a brief. Not a pitch deck. Three honest sentences: what you're trying to do, what keeps getting in the way, and what you've already tried that didn't stick.
-
-I read every one. If I can't see the friction, I'll tell you straight, and it cost you one email. If I can, you'll understand your own problem better than you did yesterday.
+Three honest sentences: what you're trying to do, what keeps getting in the way, and why you're about to lose it. Already tried something that didn't stick? Bought ten million templates? Tell me everything. A long, rambling voice note is fine. I love them, and I read (and listen to) every single one.
 
 - ✉️ [info@thestructurejunkie.com](mailto:info@thestructurejunkie.com)
 - 🌐 [thestructurejunkie.com](https://thestructurejunkie.com)
