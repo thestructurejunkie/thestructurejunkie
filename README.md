@@ -130,10 +130,10 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 
 ### Maybe I'm not the one for you. That's fine.
 
+That's why I built the **Pen and Salt app**.
+
 In the old craft guilds, nobody got to call themselves a master on their word alone. You made a piece and put it on the table: a chair, a lock, a pair of boots. If it held up, you were in. That's where the word *masterpiece* comes from. Proof first. Then trust. Then business.
 
 Somewhere along the way we lost that. "Free" turned into bait: the freebie that's really a funnel, the quick call that's really a pitch.
 
-So I built an app to bring proof first back.
-
-**Meet the Pen and Salt app.** It's a free platform where experts post real solutions to real problems: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see what they know before there's a sale, a call or a connection. If someone sounds like your person, you reach out. If not, you walk away with something that helped. No upsell. No catch.
+Pen and Salt brings proof first back. It's a free platform where experts post real solutions to real problems: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see what they know before there's a sale, a call or a connection. If someone sounds like your person, you reach out. If not, you walk away with something that helped. No upsell. No catch.
