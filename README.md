@@ -130,10 +130,10 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 
 ### The Pen and Salt app
 
-Maybe I'm not the person for you. That's okay. I built the **Pen and Salt app** for exactly that: you bring your problem, and the people who've already solved it show you how.
+Maybe I'm not the person for you. That's okay. I built something for exactly that.
 
 In the old craft guilds, nobody got to call themselves a master on their word alone. You made a piece and put it on the table: a chair, a lock, a pair of boots. If it held up, you were in. That's where the word *masterpiece* comes from. Proof first. Then trust. Then business.
 
-Somewhere along the way we lost that. "Free" turned into bait: the freebie that's really a funnel, the quick call that's really a pitch.
+Somewhere along the way we flipped it. Now it's the pitch first: the "free" guide that's really a funnel, the quick call that's really a sale. You're asked to trust before you've seen a single thing they've made.
 
-Pen and Salt brings proof first back. It's a free platform where you bring your problem, anonymously if you want, and problem solvers and experts answer with real solutions: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see what they know before there's a sale, a call or a connection. Nobody is trying to push you into a funnel, a course or a "quick call". If someone sounds like your person, you reach out. If not, you walk away with something that helped. No upsell. No catch.
+**So I built the Pen and Salt app to flip it back.** You post your problem, anonymously if you want. Problem solvers and experts answer it in the open: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see the masterpiece before you ever meet the maker. If someone's work speaks to you, you reach out. If not, you walk away with something that helped. No upsell. No catch.
