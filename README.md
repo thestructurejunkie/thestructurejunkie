@@ -128,9 +128,7 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 - 🌐 [thestructurejunkie.com](https://thestructurejunkie.com)
 - 📸 [Instagram: @thestructurejunkie](https://www.instagram.com/thestructurejunkie)
 
-### Maybe I'm not the one for you. That's fine.
-
-That's why I built the **Pen and Salt app**.
+### I built the Pen and Salt app
 
 In the old craft guilds, nobody got to call themselves a master on their word alone. You made a piece and put it on the table: a chair, a lock, a pair of boots. If it held up, you were in. That's where the word *masterpiece* comes from. Proof first. Then trust. Then business.
 
