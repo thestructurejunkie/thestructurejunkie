@@ -15,12 +15,12 @@
 **You call me when your head is full of brilliant ideas and your life or business looks like a junk drawer.**
 
 <details>
-<summary><b>:octocat: Wait, what is this place?</b> (click me if GitHub is new to you)</summary>
+<summary><b>:octocat: Wait, how did you even land here?</b> New to GitHub? Click me.</summary>
 <br>
 
 **For the devs checking my receipts:** GitHub is a cloud host for Git, the version-control system that tracks every change to every file. Every project here is a repo with a full commit history, branches for experiments, pull requests for reviewing changes, issues for bugs, and Actions that test and deploy automatically. My plugins ship straight from here: I push to `main`, and everyone who installed them gets the update.
 
-**Translated for humans:** it's a big garage where builders leave their tools out with the door wide open. Everything I've made is on these shelves. No key, no account, no computer science degree. Walk in, poke around, borrow my stuff. I don't need it back.
+**Translated for the normies and proud tech dinosaurs:** it's a big garage where builders leave their tools out with the door wide open. Everything I've made is on these shelves. No key, no account, no computer science degree. Walk in, poke around, borrow my stuff. I don't need it back.
 
 **Nerd-to-human dictionary:**
 
