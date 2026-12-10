@@ -127,3 +127,7 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 - ✉️ [info@thestructurejunkie.com](mailto:info@thestructurejunkie.com)
 - 🌐 [thestructurejunkie.com](https://thestructurejunkie.com)
 - 📸 [Instagram: @thestructurejunkie](https://www.instagram.com/thestructurejunkie)
+
+### Maybe I'm not the one for you. That's fine.
+
+I built **Pen and Salt** for exactly that. It's a place to find people with the real skills to solve your problem. No upsell, no funnel, no catch. If someone sounds like your person, you reach out. Maybe you pay for their time. Maybe they're so good at what they do that they just hand you the answer. Remember when people helped each other out just because? That's the whole idea.
