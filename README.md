@@ -126,3 +126,4 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 
 - ✉️ [info@thestructurejunkie.com](mailto:info@thestructurejunkie.com)
 - 🌐 [thestructurejunkie.com](https://thestructurejunkie.com)
+- 📸 [Instagram: @thestructurejunkie](https://www.instagram.com/thestructurejunkie)
