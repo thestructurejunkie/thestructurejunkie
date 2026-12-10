@@ -1,16 +1,137 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="The Structure Junkie, Business Solutions Architect. I sit with the mess until it tells me what to build. Business or personal. Custom, every time." src="assets/banner-light.png" width="100%">
+</picture>
 
-<!--
-**thestructurejunkie/thestructurejunkie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img alt="Open for projects" src="https://img.shields.io/badge/open%20for-projects-e8590c?style=flat-square">
+  <img alt="Custom builds only" src="https://img.shields.io/badge/custom-builds%20only-1f2328?style=flat-square">
+  <img alt="Builds with Claude and Codex" src="https://img.shields.io/badge/builds%20with-Claude%20%2B%20Codex-1f2328?style=flat-square">
+  <img alt="Clients across the US and Europe" src="https://img.shields.io/badge/clients-US%20%2B%20Europe-1f2328?style=flat-square">
+</p>
 
-Here are some ideas to get you started:
+## I'm Gigi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**You call me when your head is full of brilliant ideas and your life or business looks like a junk drawer.**
+
+### Why it works when the apps, planners and coaches didn't
+
+**I don't hand you a system. I find where yours snags.**<br>
+Most help starts with an answer and squeezes you into it. I start with the friction: the exact spot where your day, your business or your head keeps jamming.
+
+**I don't ask you to change. I build around how you already work.**<br>
+If you think in voice notes, it runs on voice notes. If you only ever open one app, it lives in that app. The system bends. You don't.
+
+**I don't do your thinking. I make it clearer.**<br>
+AI should sharpen your judgement, not replace it. Everything I build keeps the decisions yours and takes the noise off your plate.
+
+### How I work
+
+Most people work forward. They spot a problem, grab the nearest solution and bolt it on. Someone else has that app, so you get that app. Someone else's system worked, so you copy it. Then it doesn't fit, and you blame yourself.
+
+I work backwards. I go through your day, your business, your life, and I look for the friction: the place where things snag, the step you dread, the workaround you stopped noticing years ago. Friction doesn't hand you the answer. But it tells you exactly where the answer has to fit.
+
+I'm the person who'll happily sit down with a knotted necklace and untangle it one link at a time. Mess doesn't scare me. Not knowing yet doesn't scare me. That's where the good solutions are hiding.
+
+Then I build the fix around *you*. Not a template. Not whatever worked for some guy on a podcast. You.
+
+Yes, that means apps, AI assistants and systems. But the tech is the easy part. The real work happens upstairs: the decision factory running 24/7 in your head. The way you actually think. The life you're living right now versus the one you keep promising yourself. What stays. What goes. What you've been carrying for years that was never yours to carry.
+
+Then we build the road from here to where you want to be, so you can grow without losing yourself on the way.
+
+And when your words finally sound like the person behind them? That's not a copywriting trick. That's what a clear head sounds like.
+
+I work with people who'd still do the thing if the money vanished tomorrow. People who want to share their gift, love the doing more than the trophy, and still make it pay.
+
+Because here's what nobody puts on the sales page: the interesting part of building anything is the mess. The client who wants a refund. The rule you didn't know existed. The day the internet decides it hates you. The "no, you can't do that" that sends you the long way round. That's not the business going wrong. That's the business teaching you.
+
+In *A Dance with Dragons*, George R.R. Martin writes: "A reader lives a thousand lives before he dies." Every book drops you into someone else's head. You get their mistakes, their wins, the thing they only figured out at the end, without having to live it all yourself.
+
+I'm obsessed with learning. Books, people, the internet, my own screw-ups. And building works the same way. Every client, every stranger with a story, every stay-at-home mom who cracked the problem you've been stuck on for a year: it all goes in, and it all comes out in what I make. You never stop learning by doing.
+
+So I'm not here to sand the life out of your business. You need the ups and downs. You need to work through the hard parts with real people, because that's where the good stuff comes from. My job is to contain the mess so nothing breaks: not your head, not your body, not your business.
+
+<details>
+<summary><b>Wait, what is this place?</b> (click me if GitHub is new to you)</summary>
+<br>
+
+**The server room version:** GitHub is a distributed version-control platform built on Git. Public repositories, full commit history, branches, forks, pull requests, issue tracking, open-source licensing. Have you tried turning it off and on again?
+
+**Translated for normal people and proud tech dinosaurs:** it's a big garage where people who build things leave their tools out with the door wide open. Everything I've made is on these shelves. No key, no account, no computer science degree. Walk in, poke around, borrow my stuff. I don't need it back.
+
+**Nerd-to-human dictionary:**
+
+- **Repository** = one folder, one project. Each tile below is one.
+- **Fork** = making your own copy. Go wild. You can't break mine.
+- **Commit history** = every change I ever made, timestamped. Receipts that I actually built it at 2am.
+- **Open source** = free. Take it. Use it.
+- **Claude and Codex** = the AI coworkers I build with. They never steal my lunch from the office fridge. Install steps are on each project page, written for humans, not for the guy who lives in the server room.
+
+</details>
+
+### This is for you if
+
+You have twelve ideas, three half-built tools and a Notion graveyard. Or your life admin is held together by memory and good luck: paperwork everywhere, family logistics in your head, a system that only works on the days you're not tired.
+
+You'd rather have one thing that fits than ten things that almost do. If you want a template, there are a million of them. If you want the thing that only works for you, keep reading.
+
+### Where I'm coming from
+
+I've been a lawyer, an Apple tech, a brand strategist and a copywriter. Different jobs, same skill: walk into the mess nobody else wants to touch, find the one thread that's actually stuck, and pull it.
+
+Most of my clients are in the US. All of my work is custom.
+
+### What I build
+
+**For your business**
+- Custom apps and client portals, built around how your business really runs
+- AI assistants that know your business, your clients and your voice
+- Automations for the jobs you keep putting off
+- Brand voice and content that sounds like you on your best day
+
+**For your life**
+- Life admin systems: paperwork, bills, filing and deadlines that stop living in your head
+- Family logistics in one place: schedules, school, appointments, who needs to know what
+- A personal AI assistant that paces your day instead of adding to it
+
+**For your head**
+- The decision factory: what to keep, what to drop, what's next, and in what order
+
+### Three ways in
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/offers-dark.png">
+  <img alt="01 Clarity: I find what's broken, what's missing and what to fix first. 02 Foundation: we get your idea out of your head and into a real plan, brand and system. 03 Custom build: I design and build the fix, app, AI assistant or automation." src="assets/offers-light.png" width="100%">
+</picture>
+
+### Don't take my word for it
+
+Here's something I built. It's free. Use it.
+
+<a href="https://github.com/thestructurejunkie/engineering-study-coach">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-study-coach-dark.png">
+  <img alt="Engineering Study Coach. Free, works in Claude. A patient, visual tutor for engineering students. Get it free." src="assets/card-study-coach-light.png" width="100%">
+</picture>
+</a>
+
+My son is at university studying marine engineering. He's smart, and when something clicks he lights up and runs with it. Demands and deadlines are a different story. The textbooks weren't landing, and the friction wasn't the maths. It was how it was being explained, and how much it all asked of him at once.
+
+So I built him a tutor that explains things the way his brain works, with pictures, at 11pm when he's actually curious. And here's the part I care about most: it doesn't do the thinking for him. I want competent engineers, not people who can prompt their way through an exam. None of my kids get to use AI to replace their own thinking. It's there to make them think better.
+
+Then I gave it away. Free, to anyone.
+
+### Why would I give it away?
+
+Because the app was never the clever part. Anyone can build an app now. AI writes the code in an afternoon.
+
+The clever part is everything before the code: sitting with one person's mess until you can see exactly where it snags. Nobody can download that part. That's what you're actually hiring.
+
+### Send me the mess
+
+Not a brief. Not a pitch deck. Three honest sentences: what you're trying to do, what keeps getting in the way, and what you've already tried that didn't stick.
+
+I read every one. If I can't see the friction, I'll tell you straight, and it cost you one email. If I can, you'll understand your own problem better than you did yesterday.
+
+- ✉️ [info@thestructurejunkie.com](mailto:info@thestructurejunkie.com)
+- 🌐 [thestructurejunkie.com](https://thestructurejunkie.com)
