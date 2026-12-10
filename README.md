@@ -130,10 +130,12 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 
 ### The Pen and Salt app
 
-Maybe I'm not the person for you. That's okay. I built something for exactly that.
+I show before I charge. That's the whole point of this page, and it's how I want to work. I want to be around people who are obsessed with solving problems, the ones who can't walk past a mess without wanting to fix it. That's what I do: when something's missing, I build it. For me, and for anyone who needs it, shaped around what they actually want.
+
+So when I couldn't find a place where people prove what they can do before they pitch, I built one.
 
 In the old craft guilds, nobody got to call themselves a master on their word alone. You made a piece and put it on the table: a chair, a lock, a pair of boots. If it held up, you were in. That's where the word *masterpiece* comes from. Proof first. Then trust. Then business.
 
 Somewhere along the way we flipped it. Now it's the pitch first: the "free" guide that's really a funnel, the quick call that's really a sale. You're asked to trust before you've seen a single thing they've made.
 
-**So I built the Pen and Salt app to flip it back.** You post your problem, anonymously if you want. Problem solvers and experts answer it in the open: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see the masterpiece before you ever meet the maker. If someone's work speaks to you, you reach out. If not, you walk away with something that helped. No upsell. No catch.
+**The Pen and Salt app flips it back.** You post your problem, anonymously if you want. Problem solvers and experts answer it in the open: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see the masterpiece before you ever meet the maker. If someone's work speaks to you, you reach out. If not, you walk away with something that helped. No upsell. No catch.
