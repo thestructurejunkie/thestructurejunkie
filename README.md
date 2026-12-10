@@ -134,4 +134,6 @@ In the old craft guilds, nobody got to call themselves a master on their word al
 
 Somewhere along the way we lost that. "Free" turned into bait: the freebie that's really a funnel, the quick call that's really a pitch.
 
-So I built **Pen and Salt** to bring proof first back. Experts post real solutions to real problems: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see what they know before there's a sale, a call or a connection. If someone sounds like your person, you reach out. If not, you walk away with something that helped. No upsell. No catch.
+So I built an app to bring proof first back.
+
+**Meet the Pen and Salt app.** It's a free platform where experts post real solutions to real problems: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see what they know before there's a sale, a call or a connection. If someone sounds like your person, you reach out. If not, you walk away with something that helped. No upsell. No catch.
