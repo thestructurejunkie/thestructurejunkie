@@ -130,7 +130,7 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 
 ### The Pen and Salt app
 
-Maybe I'm not the person for you. That's okay. I built a platform for exactly that: the **Pen and Salt app**, where you find the people with the real skills to solve your problem.
+Maybe I'm not the person for you. That's okay. I built the **Pen and Salt app** for exactly that: you bring your problem, and the people who've already solved it show you how.
 
 In the old craft guilds, nobody got to call themselves a master on their word alone. You made a piece and put it on the table: a chair, a lock, a pair of boots. If it held up, you were in. That's where the word *masterpiece* comes from. Proof first. Then trust. Then business.
 
