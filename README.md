@@ -20,7 +20,8 @@
 Most help starts with an answer and squeezes you into it. I start with the friction: the exact spot where your day, your business or your head keeps jamming.
 
 **I don't ask you to change. I build around how and where you already think.**<br>
-If your ideas show up as voice notes, the system takes voice notes. If your day runs through your messages, it meets you there instead of sending you to one more app. No more jumping between ten tools to find one thought. The system bends. You don't.
+You live in WhatsApp. Your team lives in Slack. Your best ideas hit you as voice notes in the car. Your to-dos are scattered across Notion, your inbox and the back of a receipt. Sound familiar?<br>
+I don't hand you app number eleven. I build around the ones you already use, so your thinking lands in one place and stays there. No more ten tabs to find one idea. The system bends. You don't.
 
 **I don't do your thinking. I make it clearer.**<br>
 AI should sharpen your judgement, not replace it. Everything I build keeps the decisions yours and takes the noise off your plate.
