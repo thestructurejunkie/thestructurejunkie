@@ -19,8 +19,8 @@
 **I don't hand you a system. I find where yours snags.**<br>
 Most help starts with an answer and squeezes you into it. I start with the friction: the exact spot where your day, your business or your head keeps jamming.
 
-**I don't ask you to move in. I build where you already live.**<br>
-If you live in WhatsApp, it runs in WhatsApp. If you think in voice notes, it takes voice notes. If you only ever open one app, it lives in that app. The system bends. You don't.
+**I don't ask you to change. I build around how and where you already think.**<br>
+If your ideas show up as voice notes, the system takes voice notes. If your day runs through your messages, it meets you there instead of sending you to one more app. No more jumping between ten tools to find one thought. The system bends. You don't.
 
 **I don't do your thinking. I make it clearer.**<br>
 AI should sharpen your judgement, not replace it. Everything I build keeps the decisions yours and takes the noise off your plate.
