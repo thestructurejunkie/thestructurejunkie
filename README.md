@@ -130,4 +130,8 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 
 ### Maybe I'm not the one for you. That's fine.
 
-I built **Pen and Salt** for exactly that. It's a place to find people with the real skills to solve your problem. No upsell, no funnel, no catch. If someone sounds like your person, you reach out. Maybe you pay for their time. Maybe they're so good at what they do that they just hand you the answer. Remember when people helped each other out just because? That's the whole idea.
+In the old craft guilds, nobody got to call themselves a master on their word alone. You made a piece and put it on the table: a chair, a lock, a pair of boots. If it held up, you were in. That's where the word *masterpiece* comes from. Proof first. Then trust. Then business.
+
+Somewhere along the way we lost that. "Free" turned into bait: the freebie that's really a funnel, the quick call that's really a pitch.
+
+So I built **Pen and Salt** to bring proof first back. Experts post real solutions to real problems: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see what they know before there's a sale, a call or a connection. If someone sounds like your person, you reach out. If not, you walk away with something that helped. No upsell. No catch.
