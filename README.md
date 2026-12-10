@@ -138,4 +138,10 @@ Somewhere along the way we flipped it. Now it's the pitch first: the "free" guid
 
 So I built a platform that flips it back. It's called **Pen and Salt**. You post your problem, anonymously if you want. Problem solvers and experts answer it in the open: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see the masterpiece before you ever meet the maker. If someone's work speaks to you, you reach out. If not, you walk away with something that helped. No upsell. No catch.
 
-Remember when networking meant helping someone out? Before affiliate links, referral fees, commission splits and contractor agreements. Before you had to pay a membership to sit in a room and swap business cards. You met someone good, they helped you, and you never forgot them. That's the kind of collaboration Pen and Salt is built for.
+Remember when networking meant helping someone out? Before affiliate links, referral fees, commission splits and contractor agreements. Before you paid a membership to sit in a room and swap business cards.
+
+In 1983, Warren Buffett walked into Nebraska Furniture Mart and asked Rose Blumkin, "Mrs B", if she'd sell. She'd started the store in 1937 with $500, and she couldn't read or write English. He'd watched her run it for years. They shook hands. A one-page agreement. No audit. About $55 million.
+
+Charlie Munger had a line for why that kind of deal is so rare now: "Show me the incentive and I'll show you the outcome." Pay people per referral and you get referrals, not recommendations.
+
+Buffett didn't need a contract. He'd already seen the work. **Pen and Salt gives you that, without the twenty-year wait.**
