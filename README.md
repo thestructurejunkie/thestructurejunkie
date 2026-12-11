@@ -14,6 +14,8 @@
 
 **You call me when your head is full of brilliant ideas and your life or business looks like a junk drawer.**
 
+*How I work: proof first. Then trust. Then business.*
+
 <details>
 <summary><b>🐙 Wait, how did you even land here? New to GitHub? Click me.</b></summary>
 <br>
@@ -132,7 +134,7 @@ And it never does the work for him. *The thinking was always his.* **The coach j
 
 And it's one build out of many. Apps, AI assistants, client systems: the rest lives on my website. **[Go and have a look at thestructurejunkie.com](https://thestructurejunkie.com)**
 
-### Need more help? Send me the mess.
+### Send me the mess. I'll find the thread.
 
 Found me here and want to know more? **Skip the brief. Skip the pitch deck.** It doesn't even need to be professional.
 
