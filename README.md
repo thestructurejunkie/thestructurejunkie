@@ -38,50 +38,54 @@
 ### Why it works when the apps, planners and coaches didn't
 
 **I don't hand you a system. I find where yours snags.**<br>
-Most help starts with an answer and squeezes you into it. I start with the friction: the exact spot where your day, your business or your head keeps jamming.
+Most help starts with an answer and squeezes you into it. I start with **the friction**: the exact spot where your day, your business or your head keeps jamming.
 
 **I don't ask you to change. I build around how and where you already think.**<br>
-You live in WhatsApp. Your team lives in Slack. Your best ideas hit you as voice notes in the car. Your to-dos are scattered across Notion, your inbox and the back of a receipt. Sound familiar?<br>
-I don't hand you app number eleven. I build around the ones you already use, so your thinking lands in one place and stays there. No more ten tabs to find one idea. The system bends. You don't.
+You live in WhatsApp. Your team lives in Slack. Your best ideas hit you as voice notes in the car. Your to-dos are scattered across Notion, your inbox and the back of a receipt. *Sound familiar?*<br>
+I don't hand you app number eleven. I build around the ones you already use, so your thinking lands in one place and stays there. No more ten tabs to find one idea. **The system bends. You don't.**
 
 **I don't do your thinking. I make it clearer.**<br>
-AI should sharpen your judgement, not replace it. Everything I build keeps the decisions yours and takes the noise off your plate.
+AI should sharpen your judgement, *not replace it.* Everything I build keeps **the decisions yours** and takes the noise off your plate.
 
 ### How I work
 
-Most people work forward. They spot a problem, grab the nearest solution and bolt it on. Someone else has that app, so you get that app. Someone else's system worked, so you copy it. Then it doesn't fit, and you blame yourself.
+**Most people work forward.** They spot a problem, grab the nearest solution and bolt it on. Someone else has that app, so you get that app. Someone else's system worked, so you copy it. Then it doesn't fit, and *you blame yourself.*
 
-I work backwards. I go through your day, your business, your life, and I look for the friction: the place where things snag, the step you dread, the workaround you stopped noticing years ago. Friction doesn't hand you the answer. But it tells you exactly where the answer has to fit.
+**I work backwards.** I go through your day, your business, your life, and I look for the friction: the place where things snag, the step you dread, the workaround you stopped noticing years ago. Friction doesn't hand you the answer. But it tells you **exactly where the answer has to fit.**
 
-I'm the person who'll happily sit down with a knotted necklace and untangle it one link at a time. Mess doesn't scare me. Not knowing yet doesn't scare me. That's where the good solutions are hiding.
+I'm the person who'll happily sit down with *a knotted necklace* and untangle it one link at a time. Mess doesn't scare me. Not knowing yet doesn't scare me. **That's where the good solutions are hiding.**
 
-Then I build the fix around *you*. Not a template. Not whatever worked for some guy on a podcast. You.
+Then I build the fix around *you*. Not a template. Not whatever worked for some guy on a podcast. **You.**
 
-Yes, that means apps, AI assistants and systems. But the tech is the easy part. The real work happens upstairs: the decision factory running 24/7 in your head. The way you actually think. The life you're living right now versus the one you keep promising yourself. What stays. What goes. What you've been carrying for years that was never yours to carry.
+Yes, that means apps, AI assistants and systems. **But the tech is the easy part.** The real work happens upstairs: *the decision factory* running 24/7 in your head. The way you actually think. The life you're living right now versus the one you keep promising yourself. What stays. What goes. What you've been carrying for years that *was never yours to carry.*
 
-Then we build the road from here to where you want to be, so you can grow without losing yourself on the way.
+Then we build **the road from here to where you want to be**, so you can grow without losing yourself on the way.
 
-And when your words finally sound like the person behind them? That's not a copywriting trick. That's what a clear head sounds like.
+And when your words finally sound like the person behind them? That's not a copywriting trick. **That's what a clear head sounds like.**
 
 ### Why me
 
-I work with people who'd still do the thing if the money vanished tomorrow. People who want to share their gift, love the doing more than the trophy, and still make it pay.
+I work with people who'd still do the thing **if the money vanished tomorrow.** People who want to share their gift, *love the doing more than the trophy*, and still make it pay.
 
-Because here's what nobody puts on the sales page: the interesting part of building anything is the mess. The client who wants a refund. The rule you didn't know existed. The day the internet decides it hates you. The "no, you can't do that" that sends you the long way round. That's not the business going wrong. That's the business teaching you.
+Because here's what nobody puts on the sales page: **the interesting part of building anything is the mess.** The client who wants a refund. The rule you didn't know existed. The day the internet decides it hates you. The "no, you can't do that" that sends you the long way round. That's not the business going wrong. **That's the business teaching you.**
 
-In *A Dance with Dragons*, George R.R. Martin writes: "A reader lives a thousand lives before he dies." Every book drops you into someone else's head. You get their mistakes, their wins, the thing they only figured out at the end, without having to live it all yourself.
+In *A Dance with Dragons*, George R.R. Martin writes:
 
-I'm obsessed with learning, and I read like it's oxygen. I build the same way. Every book, every client, every stranger with a story, every stay-at-home mom who cracked the problem you've been stuck on for a year: it all goes in, and it all comes out in what I make. You never stop learning by doing.
+> **"A reader lives a thousand lives before he dies."**
 
-And here's the part most systems get wrong. Seth Godin's Purple Cow makes a simple point: nobody pulls over to look at a brown cow. Your strange route here, the scars, the odd mix of skills nobody else has: that's the purple. Most systems sand it off so you fit the template. I keep it, and build the structure around it.
+Every book drops you into someone else's head. You get their mistakes, their wins, the thing they only figured out at the end, without having to live it all yourself.
 
-You still need the ups and downs, and real people to work through them with, because that's where the good stuff comes from. My job is to contain the mess so nothing breaks: not your head, not your body, not your business.
+**I'm obsessed with learning, and I read like it's oxygen.** I build the same way. Every book, every client, every stranger with a story, every stay-at-home mom who cracked the problem you've been stuck on for a year: it all goes in, and it all comes out in what I make. *You never stop learning by doing.*
+
+And here's the part most systems get wrong. Seth Godin's *Purple Cow* makes a simple point: *nobody pulls over to look at a brown cow.* Your strange route here, the scars, the odd mix of skills nobody else has: that's the purple. Most systems sand it off so you fit the template. **I keep it, and build the structure around it.**
+
+You still need the ups and downs, and real people to work through them with, because that's where the good stuff comes from. My job is to **contain the mess so nothing breaks**: not your head, not your body, not your business.
 
 ### Where I'm coming from
 
-I've been a lawyer, an Apple tech, a brand strategist and a copywriter. Different jobs, same skill: walk into the mess nobody else wants to touch, find the one thread that's actually stuck, and pull it.
+I've been a lawyer, an Apple tech, a brand strategist and a copywriter. Different jobs, same skill: **walk into the mess nobody else wants to touch, find the one thread that's actually stuck, and pull it.**
 
-Most of my clients are in the US. All of my work is custom.
+Most of my clients are in the US. **All of my work is custom.**
 
 ### What I build
 
@@ -101,7 +105,7 @@ Most of my clients are in the US. All of my work is custom.
 
 ### Just in time for exam season: a little freebie
 
-One of my builds, free because it is. Use it.
+One of my builds, free because it is. **Use it.**
 
 <a href="https://github.com/thestructurejunkie/engineering-study-coach">
 <picture>
@@ -110,19 +114,29 @@ One of my builds, free because it is. Use it.
 </picture>
 </a>
 
-My son is at university studying marine engineering. He's smart, and when something clicks he lights up and runs with it. Demands and deadlines are a different story. The textbooks weren't landing, and the friction wasn't the maths. It was how it was being explained, and how much it all asked of him at once.
+My son is at university studying marine engineering. **He's sharp.** Hand him a problem and he'll reason his way through it.
 
-So I built him a tutor that explains things the way his brain works, with pictures, at 11pm when he's actually curious. And here's the part I care about most: it doesn't do the thinking for him. I want competent engineers, not people who can prompt their way through an exam. None of my kids get to use AI to replace their own thinking. It's there to make them think better.
+**Structure is another story.** Planning the week. Getting started. And above all, *starting again after a break*, when three days off turns into ten and the pile looks like a wall.
 
-Then I gave it away.
+So I built him a coach for **the part nobody teaches.**
+
+It breaks the week into pieces small enough to start. Twice a week it checks in. And when he goes quiet, it doesn't send a lecture. It sends this:
+
+> *"Oi. Five days of radio silence. Either you've been studying in secret or you haven't 😏 Let's find out."*
+
+**One question and he's back in.**
+
+And it never does the work for him. *The thinking was always his.* **The coach just makes sure he shows up for it.**
+
+**Then I gave it away.**
 
 And it's one build out of many. Apps, AI assistants, client systems: the rest lives on my website. **[Go and have a look at thestructurejunkie.com](https://thestructurejunkie.com)**
 
 ### Need more help? Send me the mess.
 
-Found me here and want to know more? Skip the brief. Skip the pitch deck. It doesn't even need to be professional.
+Found me here and want to know more? **Skip the brief. Skip the pitch deck.** It doesn't even need to be professional.
 
-Three honest sentences: what you're trying to do, what keeps getting in the way, and why you're about to lose it. Already tried something that didn't stick? Bought ten million templates? Tell me everything. A long, rambling voice note is fine. I love them, and I read (and listen to) every single one.
+**Three honest sentences:** what you're trying to do, what keeps getting in the way, and why you're about to lose it. Already tried something that didn't stick? Bought ten million templates? Tell me everything. *A long, rambling voice note is fine.* I love them, and I read (and listen to) every single one.
 
 - ✉️ [info@thestructurejunkie.com](mailto:info@thestructurejunkie.com)
 - 🌐 [thestructurejunkie.com](https://thestructurejunkie.com)
@@ -130,18 +144,22 @@ Three honest sentences: what you're trying to do, what keeps getting in the way,
 
 ### Proof first. Then trust. Then business.
 
-I show before I charge. That's the whole point of this page, and it's how I want to work. I want to be around people who are obsessed with solving problems, the ones who can't walk past a mess without wanting to fix it. That's what I do: when something's missing, I build it. For me, and for anyone who needs it, shaped around what they actually want.
+**I show before I charge.** That's the whole point of this page, and it's how I want to work. I want to be around people who are obsessed with solving problems, the ones who can't walk past a mess without wanting to fix it. That's what I do: **when something's missing, I build it.** For me, and for anyone who needs it, shaped around what they actually want.
 
-In the old craft guilds, nobody got to call themselves a master on their word alone. You made a piece and put it on the table: a chair, a lock, a pair of boots. If it held up, you were in. That's where the word *masterpiece* comes from. Proof first. Then trust. Then business.
+In the old craft guilds, nobody got to call themselves a master on their word alone. You made a piece and put it on the table: a chair, a lock, a pair of boots. If it held up, you were in. That's where the word *masterpiece* comes from. **Proof first. Then trust. Then business.**
 
-Somewhere along the way we flipped it. Now it's the pitch first: the "free" guide that's really a funnel, the quick call that's really a sale. You're asked to trust before you've seen a single thing they've made.
+**Somewhere along the way we flipped it.** Now it's the pitch first: the "free" guide that's really a funnel, the quick call that's really a sale. You're asked to *trust before you've seen a single thing they've made.*
 
-So I built a platform that flips it back. It's called **Pen and Salt**. You post your problem, anonymously if you want. Problem solvers and experts answer it in the open: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. You see the masterpiece before you ever meet the maker. If someone's work speaks to you, you reach out. If not, you walk away with something that helped. No upsell. No catch.
+So I built a platform that flips it back. It's called **Pen and Salt**. You post your problem, anonymously if you want. Problem solvers and experts answer it in the open: a tip, a shortcut, a pointer to where the answer lives, sometimes the whole fix. **You see the masterpiece before you ever meet the maker.** If someone's work speaks to you, you reach out. If not, you walk away with something that helped. *No upsell. No catch.*
 
-Remember when you did business with someone because you'd seen their work? Before affiliate links, referral fees, commission splits and contractor agreements. Before you paid a membership to sit in a room and swap business cards.
+**Remember when you did business with someone because you'd seen their work?** Before affiliate links, referral fees, commission splits and contractor agreements. Before you paid a membership to sit in a room and swap business cards.
 
-In 1983, Warren Buffett walked into Nebraska Furniture Mart and asked Rose Blumkin, "Mrs B", if she'd sell. She'd started the store in 1937 with $500, and she couldn't read or write English. He'd watched her run it for years. They shook hands. A one-page agreement. No audit. About $55 million.
+In 1983, Warren Buffett walked into Nebraska Furniture Mart and asked Rose Blumkin, "Mrs B", if she'd sell. She'd started the store in 1937 with $500, and she couldn't read or write English. He'd watched her run it for years. They shook hands. **A one-page agreement. No audit. About $55 million.**
 
-Charlie Munger had a line for why that kind of deal is so rare now: "Show me the incentive and I'll show you the outcome." Pay people per referral and you get referrals, not recommendations.
+Charlie Munger had a line for why that kind of deal is so rare now:
+
+> **"Show me the incentive and I'll show you the outcome."**
+
+Pay people per referral and you get referrals, *not recommendations.*
 
 Buffett didn't need a contract. He'd already seen the work. **Pen and Salt gives you that, without the twenty-year wait.**
