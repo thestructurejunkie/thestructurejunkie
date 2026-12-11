@@ -14,8 +14,6 @@
 
 **You call me when your head is full of brilliant ideas and your life or business looks like a junk drawer.**
 
-*How I work: proof first. Then trust. Then business.*
-
 <details>
 <summary><b>🐙 Wait, how did you even land here? New to GitHub? Click me.</b></summary>
 <br>
@@ -144,7 +142,7 @@ Found me here and want to know more? **Skip the brief. Skip the pitch deck.** It
 - 🌐 [thestructurejunkie.com](https://thestructurejunkie.com)
 - 📸 [Instagram: @thestructurejunkie](https://www.instagram.com/thestructurejunkie)
 
-### Proof first. Then trust. Then business.
+### How I work: proof first. Then trust. Then business.
 
 **I show before I charge.** That's the whole point of this page, and it's how I want to work. I want to be around people who are obsessed with solving problems, the ones who can't walk past a mess without wanting to fix it. That's what I do: **when something's missing, I build it.** For me, and for anyone who needs it, shaped around what they actually want.
 
