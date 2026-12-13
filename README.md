@@ -114,6 +114,9 @@ One of my builds, free because it is. **Use it.**
 </picture>
 </a>
 
+[![Get it in the Claude directory](https://img.shields.io/badge/Get%20it%20in%20the%20Claude%20directory-D97757?style=for-the-badge)](https://claude.ai/customize/plugins/id/86ec27a1-7b70-48be-bbce-1ccb05dc07ba%40anthropic-plugin-directory?via=directory)
+
+
 My son is at university studying marine engineering. **He's sharp.** Hand him a problem and he'll reason his way through it.
 
 **Structure is another story.** Planning the week. Getting started. And above all, *starting again after a break*, when three days off turns into ten and the pile looks like a wall.
