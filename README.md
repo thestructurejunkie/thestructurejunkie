@@ -133,6 +133,8 @@ And it never does the work for him. *The thinking was always his.* **The coach j
 
 **Then I gave it away.**
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z716KI87)
+
 And it's one build out of many. Apps, AI assistants, client systems: the rest lives on my website. **[Go and have a look at thestructurejunkie.com](https://thestructurejunkie.com)**
 
 ### Send me the mess. I'll find the thread.
