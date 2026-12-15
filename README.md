@@ -135,7 +135,25 @@ And it never does the work for him. *The thinking was always his.* **The coach j
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z716KI87)
 
-And it's one build out of many. Apps, AI assistants, client systems: the rest lives on my website. **[Go and have a look at thestructurejunkie.com](https://thestructurejunkie.com)**
+### And one for the storytellers
+
+<a href="https://github.com/thestructurejunkie/story-illustrator">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-story-illustrator-dark.png">
+  <img alt="Story Illustrator. Free, works in Claude, ChatGPT and Codex. Turns your story, essay or newsletter into hand-drawn pictures that look like one artist drew them all, with the same characters in every picture. Get it free." src="assets/card-story-illustrator-light.png" width="100%">
+</picture>
+</a>
+
+[![Read the tutorial](https://img.shields.io/badge/Read%20the%20tutorial-1f6feb?style=for-the-badge)](https://github.com/thestructurejunkie/story-illustrator/blob/main/TUTORIAL.md)
+[![Download the skill](https://img.shields.io/badge/Download%20the%20skill-D97757?style=for-the-badge)](https://github.com/thestructurejunkie/story-illustrator/releases/latest/download/story-illustrator.zip)
+
+**Your AI pictures aren't bad. They're just all by different artists.**
+
+So this skill casts your characters before it draws a single scene. Then every picture gets the same hand, the same style and the same faces: ink line, watercolour, warm paper, and one red thing the eye can follow from picture to picture. The ones on the card are from Gogol's *The Overcoat*.
+
+*Pictures made with an AI image tool, using the skill.*
+
+And they're two builds out of many. Apps, AI assistants, client systems: the rest lives on my website. **[Go and have a look at thestructurejunkie.com](https://thestructurejunkie.com)**
 
 ### Send me the mess. I'll find the thread.
 
